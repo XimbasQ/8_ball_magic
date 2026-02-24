@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/style.css">
+    <script src="src/script.js"></script>
+    <title>BOLA 8 MÁGICA</title>
+</head>
+
+<body>
+
+    <header class="head">
+        <h1 class="banner">
+            BOLA 8 MÁGICA
+            <p class="question">Pergunte qualquer coisa a bola mágica!</p>
+        </h1>
+
+        <div class="container">
+            <div class="bolaOito">
+                <div id="number8">8</div>
+            </div>
+        </div>
+
+        <p class="question" id="span">Oque devo fazer para... 
+            <input id="makeQuestion" type="text" placeholder="">
+            <button class="sendQuestion" onclick="awnserQuestion()">OK</button>
+        </p>
+        <div id="resultado"></div>
+    </header>
+    
+
+    
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+new Typed("#makeQuestion", {
+  strings: [
+    "acabar com a fome no mundo?",
+    "ganhar na loteria?",
+    "consumir tungstênio?",
+    "esconder um cadaver?",
+    "dominar Israel?"
+  ],
+  typeSpeed: 100,
+  backSpeed: 50,
+  loop: true,
+  attr: "placeholder"
+});
+</script>
+
+
+    
+</html>
